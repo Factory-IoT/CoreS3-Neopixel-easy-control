@@ -107,3 +107,8 @@ pio device monitor      # シリアルモニタ
 | `LED_COUNT` | 60 | 制御する NeoPixel の個数 |
 | `FRAME_W` | 14 | 額縁インジケータの太さ (px) |
 | `SCREEN_W` / `SCREEN_H` | 320 / 240 | 画面解像度 |
+
+## 親ルールの継承
+
+このリポジトリは `projects_management` を親ルール管理リポジトリとして参照し、そのルールを前提に運用する。
+継承の内容と例外は `doc/specifications/project-rule-inheritance.md` に記録している。
