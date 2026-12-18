@@ -18,6 +18,7 @@
   - `rules/rule-inheritance-standard.md`
   - `rules/mcp-service-standard.md`
   - `rules/pr-review-standard.md` (継承の節 v3 で追加)
+- タスク管理: `doc/specifications/task-file-standard.md`
 - 利用できる社内サービス: `doc/services/mcp-catalog.md`
 
 ## このリポジトリの仕様書
@@ -31,7 +32,7 @@ README の末尾に、親ルールの継承を宣言する節を置いている�
 | 項目 | 内容 |
 |------|------|
 | 初回継承日 | 2026-12-10 (継承の節 v1 を CLAUDE.md / AGENTS.md に追加) |
-| 最終確認日 | 2026-12-18 (継承の節 v3、ブートローダー、本文書を追加) |
+| 最終確認日 | 2026-12-18 (継承の節 v3、ブートローダー、タスク管理、本文書を追加) |
 | 確認者 | Claude Code が作成。管理者の承認で確定する |
 | 例外の有無 | あり (下記) |
 
@@ -65,9 +66,9 @@ README の末尾に、親ルールの継承を宣言する節を置いている�
 
 ## AGENTS.md / CLAUDE.md のブートローダー
 
-次のテンプレートの継承宣言の部分を、継承の節 (`pm-inherit: services`) の前に置いている。
+次のテンプレートの継承宣言の部分を継承の節 (`pm-inherit: services`) の前に、「タスク管理」の節を継承の節の後に置いている。
 
 - `projects_management/doc/specifications/agents-bootstrap-template.md`
 - `projects_management/doc/specifications/claude-bootstrap-template.md`
 
-テンプレートの「タスク管理」(`TASKS.md`) の節は、まだ取り込んでいない。取り込むかは管理者が判断する。
+タスクはルートの `TASKS.md` で管理する (`task-file-standard.md`、プロジェクトキーは `CoreS3-Neopixel-easy-control`)。

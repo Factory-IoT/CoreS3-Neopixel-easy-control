@@ -45,3 +45,21 @@ main へは PR で入れる。承認とマージは `projects_management/rules/p
 - 管理者の承認を得てから、作成者がマージする。承認のない PR はマージしない
 - レビュー結果、PR の説明とコメント、管理者への報告は日本語で書く
 <!-- /pm-inherit: services -->
+
+## タスク管理
+
+このリポジトリは `TASKS.md` をリポジトリルートに置き、自身のタスクを管理する。
+
+- 記法・運用は `projects_management/doc/specifications/task-file-standard.md` に準拠する (スキーマ: `htm-tasks-v1`)
+- ひな型: `projects_management/doc/specifications/tasks-template.md`
+- 上位ポータル (http://192.168.1.64:3030) が自動収集する
+
+作業中は次を厳守:
+
+- 新規タスクを発見・想起したら `TASKS.md` の `## 進行中` セクションに追記する
+- 作業着手時に該当タスクを `[ ]` → `[/]` (in_progress) に変更する
+- 完了時に `[x]` (done) に変更する。任意で `## 完了` セクションへ移動
+- ブロック発生時は `[!]` (blocked) にし、サブバレットで理由を書く
+- 取り下げ時は `[-]` (dropped)、本文は `~~取り消し線~~` で残す
+- `TASKS.md` を変更したら frontmatter の `updated_at` を当日に更新する
+- これらの更新は可能な限りコミット単位で行う
