@@ -111,4 +111,4 @@ pio device monitor      # シリアルモニタ
 ## 親ルールの継承
 
 このリポジトリは `projects_management` を親ルール管理リポジトリとして参照し、そのルールを前提に運用する。
-継承の内容と例外は `doc/specifications/project-rule-inheritance.md` に記録している。
+継承の内容、例外、適用範囲外は `doc/specifications/project-rule-inheritance.md` に記録している。
