@@ -1,5 +1,32 @@
 # CLAUDE
 
+このリポジトリの親ルール正本は `projects_management` にある。
+
+作業開始前に必ず次を確認すること。
+
+確認順序:
+
+1. `projects_management` の管理サイトを開き、「継承ガイド」を確認する
+2. `projects_management/rules/rule-inheritance-standard.md` を読む
+3. `projects_management/rules/project-registry-standard.md` を読む
+4. このリポジトリ固有の `rules/` と `doc/specifications/project-rule-inheritance.md` を読む
+
+管理サイトが見られない場合のみ、下記のリポジトリ文書を正本として読むこと。
+
+- `projects_management/doc/specifications/repository-specification.md`
+- `projects_management/rules/deploy-standard.md`
+- `projects_management/rules/web-portal-standard.md`
+- `projects_management/rules/project-registry-standard.md`
+- `projects_management/rules/rule-inheritance-standard.md`
+- `projects_management/rules/mcp-service-standard.md`
+
+AI エージェントは以下を守ること。
+
+- まず親仕様と親ルールを読む
+- このリポジトリ固有の追加ルールだけを `rules/` に置く
+- 親ルールと矛盾する独自ルールを作らない
+- 例外事項がある場合は `doc/specifications/project-rule-inheritance.md` に記録する
+
 <!-- pm-inherit: services v3 -->
 ## 社内サービスの利用 (MCP / API)
 

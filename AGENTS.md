@@ -1,5 +1,36 @@
 # AGENTS
 
+このリポジトリで作業する AI エージェントは、作業開始前に必ず
+`projects_management` の親仕様と親ルールを確認すること。
+
+確認順序:
+
+1. `projects_management` の管理サイトを開き、「継承ガイド」を確認する
+2. `projects_management/rules/rule-inheritance-standard.md` を読む
+3. `projects_management/rules/project-registry-standard.md` を読む
+4. このリポジトリ固有の `rules/` と `doc/specifications/project-rule-inheritance.md` を読む
+
+管理サイトが見られない場合のみ、下記のリポジトリ文書を正本として読むこと。
+
+親仕様:
+
+- `projects_management/doc/specifications/repository-specification.md`
+
+親ルール:
+
+- `projects_management/rules/deploy-standard.md`
+- `projects_management/rules/web-portal-standard.md`
+- `projects_management/rules/project-registry-standard.md`
+- `projects_management/rules/rule-inheritance-standard.md`
+- `projects_management/rules/mcp-service-standard.md`
+
+作業時の原則:
+
+- このリポジトリでは、親ルールを前提とした追加ルールだけを `rules/` に置く
+- 親ルール本文をこのリポジトリへコピーして改変しない
+- 親ルールと矛盾する独自ルールを定義しない
+- このリポジトリ固有の例外や追加制約は `doc/specifications/project-rule-inheritance.md` と `rules/` に記録する
+
 <!-- pm-inherit: services v3 -->
 ## 社内サービスの利用 (MCP / API)
 
