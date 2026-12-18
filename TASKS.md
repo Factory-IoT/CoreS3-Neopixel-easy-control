@@ -1,6 +1,6 @@
 ---
 schema: htm-tasks-v1
-project: CoreS3-Neopixel-easy-control
+project: cores3-neopixel-controler
 updated_at: 2026-12-18
 ---
 

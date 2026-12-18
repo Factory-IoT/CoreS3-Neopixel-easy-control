@@ -71,4 +71,5 @@ README の末尾に、親ルールの継承を宣言する節を置いている�
 - `projects_management/doc/specifications/agents-bootstrap-template.md`
 - `projects_management/doc/specifications/claude-bootstrap-template.md`
 
-タスクはルートの `TASKS.md` で管理する (`task-file-standard.md`、プロジェクトキーは `CoreS3-Neopixel-easy-control`)。
+タスクはルートの `TASKS.md` で管理する (`task-file-standard.md`)。
+`TASKS.md` の `project` は、上位ポータル (human_task_management) の Repository.id `cores3-neopixel-controler` に合わせている。
