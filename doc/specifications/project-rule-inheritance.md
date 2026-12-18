@@ -47,7 +47,7 @@ README の末尾に、親ルールの継承を宣言する節を置いている�
 
 親ルールが定める適用範囲に、このプロジェクトが入らないもの。例外ではないため、解消予定日は書かない。
 
-- `rules/project-registry-standard.md`: Web サイトもサーバーも持たない (M5Stack CoreS3 で動くファームウェア。CoreS3 本体はサーバーに当たらず、機器に内蔵された設定画面は Web サイトに含めない。どちらも管理者の判断) ため、サービスレジストリへの登録と入口情報 (`project_key` / `metadata_url`) の提示は適用範囲外
+- `rules/project-registry-standard.md`: Web サイトもサーバーも持たない (M5Stack CoreS3 で動くファームウェア。設定画面の扱いは登録標準の適用範囲により、機器に内蔵された設定画面は Web サイトに含めない。CoreS3 本体がサーバーに当たらないことは管理者の判断) ため、サービスレジストリへの登録と入口情報 (`project_key` / `metadata_url`) の提示は適用範囲外
 - `rules/deploy-standard.md`: DB-S01 で稼働するサービスを持たないため適用範囲外。PlatformIO で CoreS3 へ書き込むだけである
 
 後から Web サイトやサーバーで動くサービスを持ったときは、その時点で登録標準の対象になり、入口情報を提示する。
